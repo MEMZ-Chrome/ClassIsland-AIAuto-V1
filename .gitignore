@@ -1,0 +1,11 @@
+﻿bin/
+obj/
+*.user
+*.suo
+.vs/
+dist/
+ci/
+ci1/
+memory.md
+classisland-1x/
+_plugin_backup/
