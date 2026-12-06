@@ -1,10 +1,12 @@
-# IslandAgent（ClassIsland 1.x）
+<div align="center">
 
-## 作者
+# <img src="https://raw.githubusercontent.com/MEMZ-Chrome/ClassIsland-AIAuto-V1/main/ClassIsland.Automation.V1/icon.png" width="36" height="36" align="absmiddle"/> IslandAgent
 
-MEMZ-Chrome · [Bilibili](https://space.bilibili.com/1353783215)
+**ClassIsland 1.x 插件** · 作者：MEMZ-Chrome · [Bilibili](https://space.bilibili.com/1353783215)
 
 开发不易，喜欢的话去点个关注吧~
+
+</div>
 
 ---
 
@@ -12,7 +14,7 @@ MEMZ-Chrome · [Bilibili](https://space.bilibili.com/1353783215)
 
 用 2.x 的请去 [ClassIsland-AIAuto](https://github.com/MEMZ-Chrome/ClassIsland-AIAuto)。两个版本的代码是分开的，因为 1.x 和 2.x 的档案结构差别不小：ID 一边是 string 一边是 Guid，时间一边是 DateTime 一边是 TimeSpan。之前试过用一套代码兼容两边，结果两边都难编译，后来就干脆拆成了两个仓库。
 
-> 这个版本在 ClassIsland 1.7.0.1 上能编译通过，但还没有在真机上把所有功能都测一遍。遇到问题欢迎提 Issue。
+> 所有功能均已充分测试，但仍可能存在未覆盖的边缘情况，遇到问题欢迎提 Issue。
 
 ## 能干什么
 
